@@ -3,10 +3,22 @@
 
 #include <string>
 
-// TODO
+enum class CourseType {
+  Lecture,
+  Seminar,
+  Practical,
+};
 
 class Course {
-  // TODO
+  private:
+    std::string course_id_;
+    CourseType courseType_;
+
+  public:
+    Course(std::string course_id_, CourseType courseType_);
+
+    std::string get_id() const;
+
 };
 
 #endif // COURSE_Η

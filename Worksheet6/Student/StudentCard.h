@@ -7,7 +7,14 @@
 #include "Student.h"
 
 class StudentCard {
-  // TODO
+  private:
+    std::string student_name_;
+
+  public:
+    StudentCard(const Student& student);
+
+    void print();
+  
 };
 
 #endif
