@@ -9,6 +9,11 @@ int main() {
   // is correct.
   Person Alice(std::array<double, 2>({0.0, 0.0}));
   Person Bob(std::array<double, 2>({1.0, 2.0}));
+  Person Alice2(Alice);
+
+  std::cout << "Alices id: " << Alice.get_id() << std::endl;
+  std::cout << "Alice2s id: " << Alice2.get_id() << std::endl;
+  std::cout << "Bob id: " << Bob.get_id() << std::endl;
 
   if (Alice.get_id() == Bob.get_id()) {
     throw std::runtime_error("Alice and Bob have the same id!");

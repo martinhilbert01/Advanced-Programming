@@ -22,6 +22,7 @@ Person& Person::operator=(const Person& other) {
   if (this == &other) return *this;
   curr_location = other.curr_location;
   status = other.status;
+  return *this;
 }
 
 std::array<double, 2> Person::get_location() const {
