@@ -20,7 +20,7 @@ private:
   // also people that disagree with it and specific names can
   // make the compiler complain. Just pick one convention and
   // be consistent.
-  const unsigned _id;
+  const unsigned id;
 
   // static class member: shared across all class objects
   // inline: so we can initialize it here, see worksheet.
