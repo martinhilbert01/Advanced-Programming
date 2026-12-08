@@ -11,6 +11,8 @@ class Student {
     const std::string reg_number_;
     std::vector<Course> courses_;
 
+    friend class StudentCard;
+
   public:
     Student(std::string name_, std::string reg_number_);
 
