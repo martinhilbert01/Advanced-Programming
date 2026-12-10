@@ -3,20 +3,16 @@
 
 #include <string>
 
-// TODO: Remove CourseType from everywhere after implementing concrete types
-enum class CourseType { Lecture, Seminar, Practical };
-
 class Course {
 protected:
   std::string _id;
-  CourseType _type;
 
 public:
-  Course(std::string, CourseType);
+  Course(std::string);
 
   std::string id() const;
 
-  std::string type() const;
+  virtual std::string type() const;
 
   // TODO: Add describe()
   virtual void describe() const;

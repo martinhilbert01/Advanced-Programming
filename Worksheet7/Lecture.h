@@ -12,6 +12,8 @@ public:
 
   Lecture(std::string id, std::string exam_date);
 
+  std::string type() const override;
+
   void describe() const override;
 };
 

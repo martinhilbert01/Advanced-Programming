@@ -12,6 +12,8 @@ public:
 
   Practical(std::string id, std::size_t num_worksheets);
 
+  std::string type() const override;
+
   void describe() const override;
 };
 
