@@ -9,6 +9,8 @@ private:
 
 public:
   // TODO: Add constructor and describe()
+
+  Practical(std::string id, std::size_t num_worksheets);
 };
 
 #endif // PRACTICAL_H
