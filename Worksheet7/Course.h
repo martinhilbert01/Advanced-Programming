@@ -19,9 +19,10 @@ public:
   std::string type() const;
 
   // TODO: Add describe()
+  virtual void describe() const;
 
   // TODO: Declare the destructor as virtual (why?)
-  ~Course() = default;
+  virtual ~Course() = default;
 };
 
 #endif // COURSE_Η

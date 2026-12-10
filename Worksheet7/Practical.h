@@ -11,6 +11,8 @@ public:
   // TODO: Add constructor and describe()
 
   Practical(std::string id, std::size_t num_worksheets);
+
+  void describe() const override;
 };
 
 #endif // PRACTICAL_H

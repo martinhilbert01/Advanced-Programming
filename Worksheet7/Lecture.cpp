@@ -1,4 +1,5 @@
 #include <iostream>
+
 #include <string>
 
 #include "Lecture.h"
@@ -9,3 +10,6 @@ Lecture::Lecture(std::string id, std::string exam_date)
 }
 
 // TODO: Add describe()
+void Lecture::describe() const {
+  std::cout << "This Lecture is sooo boring." << std::endl;
+}

@@ -11,6 +11,8 @@ public:
   // TODO: Add describe()
 
   Lecture(std::string id, std::string exam_date);
+
+  void describe() const override;
 };
 
 #endif // LECTURE_H
