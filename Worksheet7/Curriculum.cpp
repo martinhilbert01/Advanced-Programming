@@ -10,8 +10,8 @@
 // TODO: Implement the constructor
 Curriculum::Curriculum()
     : _available_courses{
-        std::make_shared<Lecture>("IN1503"), 
-        std::make_shared<Practical>("IN2186")} {
+        std::make_shared<Lecture>("IN1503", "2026-07-01"), 
+        std::make_shared<Practical>("IN2186", 5)} {
     for (const auto& course : _available_courses) {
         std::cout << "Constructing the course " << course->id() << std::endl;
     }
