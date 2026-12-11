@@ -12,8 +12,9 @@ Curriculum::Curriculum()
     : _available_courses{
         std::make_shared<Lecture>("IN1503", "2026-07-01"), 
         std::make_shared<Practical>("IN2186", 5)} {
+    std::cout << "Available courses (id, type):" << std::endl;
     for (const auto& course : _available_courses) {
-        std::cout << "Constructing the course " << course->id() << std::endl;
+        std::cout << course->id() << ", " << course->type() << std::endl;
     }
 }
 
@@ -27,15 +28,10 @@ void Curriculum::print_courses() const {
 
 // TODO: Implement request(std::string id) (the linker will complain till you do that)
 std::shared_ptr<const Course> Curriculum::request(std::string id) const {
-    try {
         for (const auto& course : _available_courses) {
             if (course->id() == id) {
-                std::shared_ptr<const Course> ptr = std::make_shared<const Course>(id);
-                return ptr;
+                return course;
             }
         }
-        throw std::out_of_range("Course with id " + id + " not found.");
-    } catch(std::out_of_range& err) {
-        std::cerr << err.what() << std::endl;
-    }
+        throw std::runtime_error("Course with id " + id + " not found.");
 }

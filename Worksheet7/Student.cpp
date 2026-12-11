@@ -12,8 +12,6 @@ Student::Student(std::string name, std::string id, const std::unique_ptr<Curricu
 void Student::register_for(std::string id) {
   try {
     // Try requesting the course from the curriculum and add it to the list
-    // std::shared_ptr<const Course> course = _study_program->request(id);
-    // std::weak_ptr<Course> wk_course = course;
     _courses.push_back(_study_program->request(id));
   } catch (std::runtime_error& e) {
     std::cout << "It looks like the program coordinators did not like your request:" << std::endl;

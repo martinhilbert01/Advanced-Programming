@@ -14,6 +14,4 @@ std::string Course::type() const {
   return "Course";
 }
 
-void Course::describe() const {
-  std::cout << "This is a course with id " << _id << std::endl;
-}
+void Course::describe() const {}
