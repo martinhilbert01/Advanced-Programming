@@ -13,15 +13,23 @@ private:
 public:
   Vec() = default;
 
-  Vec(std::size_t capacity, T initial_val);
+  Vec(std::size_t capacity, T initial_val)
+    : _capacity(capacity), _size(capacity), _arr(new T[capacity]) {
+  // set initial value
+  std::fill(_arr, _arr + _size, initial_val);
+}
 
   ~Vec() {
     delete[] _arr;
   }
 
-  std::size_t capacity() const;
+  std::size_t capacity() const {
+    return _capacity;
+  }
 
-  std::size_t size() const;
+  std::size_t size() const {
+    return _size;
+  }
 
   void push(const T& value) {
     if (_size < _capacity) {
@@ -44,10 +52,16 @@ public:
     ++_size;
   }
 
-  T& operator[](std::size_t index);
+  T& operator[](std::size_t index) {
+    return _arr[index];
+  }
 
-  T* begin();
-  T* end();
+  T* begin() {
+    return _arr;
+  }
+  T* end() {
+    return _arr + _size;
+  }
 };
 
 #endif
