@@ -3,6 +3,8 @@
 #include <vector>
 
 // TODO 1: Implement the Sortable concept.
+template<typename T> 
+concept Sortable = requires(T m, T n) { m.operator<(n); };
 
 // TODO 4: Provide an additional constraint such that animal_sort
 // only works for Sortable and Cute animals. You will need to define
